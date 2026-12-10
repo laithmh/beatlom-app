@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>beatLOM: beat markers for DaVinci Resolve</title>
+<meta name="description" content="Open a song and beatLOM finds its beats, bars and drum hits, then puts them as markers on your DaVinci Resolve Free timeline, on the exact frame. Free public beta for Windows.">
+<link rel="canonical" href="https://laithmh.github.io/beatlom-app/">
+<link rel="alternate" hreflang="en" href="https://laithmh.github.io/beatlom-app/">
+<link rel="alternate" hreflang="ar" href="https://laithmh.github.io/beatlom-app/ar/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="beatLOM: song in, markers on the beat">
+<meta property="og:description" content="Beat markers for DaVinci Resolve Free, on the exact frame. Free public beta for Windows.">
+<meta property="og:image" content="https://laithmh.github.io/beatlom-app/media/og.jpg">
+<meta property="og:url" content="https://laithmh.github.io/beatlom-app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Inter-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 105 73"><g fill="currentColor" transform="translate(-507.346857 -19.453119)"><path transform="matrix(1.185619 0 0 1.185619 -50.002864 165.738829)" d="M533.374,-100.533C533.374,-97.101 531.565,-93.891 527.946,-90.903C525.775,-89.105 522.471,-87.12 518.035,-84.949C519.833,-81.844 520.732,-79.031 520.732,-76.509C520.732,-71.303 517.37,-67.451 510.646,-64.952C505.836,-63.178 500.233,-62.291 493.836,-62.291L475.625,-62.291L488.268,-98.222L500.875,-98.222L490.124,-67.894L491.91,-67.894C495.996,-67.894 499.451,-68.361 502.276,-69.295C506.455,-70.719 508.545,-73.042 508.545,-76.264C508.545,-77.291 508.078,-78.523 507.144,-79.959C506.21,-81.395 505.743,-82.439 505.743,-83.093C505.743,-83.42 505.766,-83.653 505.813,-83.793C506.28,-84.821 507.552,-85.825 509.63,-86.805C512.502,-88.183 514.603,-89.455 515.934,-90.623C518.175,-92.56 519.296,-94.802 519.296,-97.346C519.296,-100.942 516.553,-102.74 511.066,-102.74L470.092,-102.74L475.485,-111.565L516.354,-111.565C521.724,-111.565 525.751,-110.841 528.436,-109.394C531.728,-107.619 533.374,-104.666 533.374,-100.533Z"/><path transform="matrix(0.798445 0 0 0.798445 496.704191 -8.348544)" d="M90.423,34.82C106.752,37.61 125.308,40.827 136.98,66.293C143.261,79.994 139.311,105.577 130.5,105.661C123.291,105.729 114.461,106.592 115.359,103.465C119.343,89.601 128.731,62.116 97.637,41.272C95.419,39.784 92.739,38.412 84.717,36.097C87.551,35.172 87.461,35.205 90.423,34.82Z"/><path transform="matrix(0.798445 0 0 0.798445 496.704191 -8.348544)" d="M115.141,68.866C121.264,93.898 105.383,110.722 112.482,110.738C143.065,110.807 145.076,109.999 144.479,112.492C143.828,115.213 138.078,122.632 137.439,123.455C134.762,126.909 101.479,123.565 85.524,125.391C78.367,126.211 86.04,123.303 86.209,123.239C93.054,120.645 103.363,106.791 99.566,95.477C98.18,91.345 97.175,90.511 100.822,87.996C118.672,75.691 111.544,65.218 114.5,67.579C114.875,67.878 114.766,68.567 115.141,68.866Z"/></g></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><svg aria-hidden="true"><use href="#mark"/></svg><span>beatLOM</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#how">How it works</a><a href="#features">Features</a><a href="#resolve">Resolve</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="lang" href="ar/" hreflang="ar" lang="ar">العربية</a>
+    <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg><span>Download</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-head">
+        <div>
+          <h1>Song in.<br>Markers on the beat.</h1>
+        </div>
+        <div class="hero-cta">
+          <p>Beat markers for DaVinci Resolve Free. Open a song, and beatLOM finds its beats, bars and drum hits, then puts them on your timeline on the exact frame. Stop tapping M by ear.</p>
+          <div class="row">
+            <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+            <a class="btn btn-soft" href="#how">How it works</a>
+          </div>
+          <p class="meta">Free public beta · Windows · No graphics card needed <span id="ver" data-label="· version {v}" hidden></span></p>
+        </div>
+      </div>
+      <div class="card film">
+        <video id="film" data-auto autoplay muted loop playsinline preload="metadata" poster="media/film-poster.jpg" aria-label="beatLOM in 23 seconds: a song goes in, beat and drum markers come out, and land on a DaVinci Resolve timeline">
+          <source src="media/film.mp4" type="video/mp4">
+        </video>
+        <button class="sound" id="sound" type="button" data-on="Sound on" data-off="Sound off" aria-pressed="false"><svg aria-hidden="true"><use href="#spk"/></svg><span>Sound on</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="head">
+        <h2>How it works</h2>
+        <p>Three steps, the same three the app walks you through: Song, Markers, Resolve.</p>
+      </div>
+      <div class="steps">
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/song.mp4" aria-label="A song's waveform fills with markers: red on each downbeat, blue on the other beats"></video></div>
+          <h3><span class="dot" aria-hidden="true"></span>Open a song</h3>
+          <p>MP3, WAV, FLAC, M4A or a video file. beatLOM finds the beats and the start of each bar in seconds. Downbeats are red, other beats blue.</p>
+        </article>
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/hits.mp4" aria-label="Kick and snare hits appear as their own markers under the waveform"></video></div>
+          <h3>Fix it and add hits</h3>
+          <p>Wrong tempo? Press ×2 or ÷2, tap along, or type the BPM. Add markers on the kick, snare, hi-hats, bass and more, and add or remove markers by hand.</p>
+        </article>
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/resolve.mp4" aria-label="The markers land on a DaVinci Resolve timeline above the song"></video></div>
+          <h3>Send it to Resolve</h3>
+          <p>Click Add to Resolve, then run one script in Resolve. The markers land on your timeline, lined up with the song.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="frames">
+    <div class="wrap split">
+      <div class="text">
+        <h2>On the exact frame.</h2>
+        <p>Markers tapped by ear land a frame early or late. beatLOM works out each marker's frame from the beat's time and your timeline's frame rate: 23.976, 24, 25, 29.97 (drop-frame too), 30, 50, 59.94 or 60.</p>
+        <p>With the script, Resolve itself tells beatLOM the frame rate and where the song sits, so they can't be set wrong.</p>
+      </div>
+      <div class="media">
+        <div class="card wide"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/frame.mp4" aria-label="A marker on frame 240 at 24 fps stays on the same moment at every frame rate"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="features">
+    <div class="wrap">
+      <div class="head">
+        <h2>What you get</h2>
+        <p>Automatic detection is a first draft: every marker can be fixed by hand.</p>
+      </div>
+      <ul class="feats">
+        <li class="card"><b>Grid or Free</b><span>One steady grid for most music, or every detected beat for live or changing tempo.</span></li>
+        <li class="card"><b>Accurate beats</b><span>The Beat This! model finds beats and bar starts more reliably, about 15 seconds slower.</span></li>
+        <li class="card"><b>Drum and instrument hits</b><span>Kick, snare, hi-hats, bass, chords and melody, each with its own colour and amount slider.</span></li>
+        <li class="card"><b>Separate instruments</b><span>Splits the song into drums, bass, guitar, piano, vocals and other, and marks each from its own part.</span></li>
+        <li class="card"><b>Script or EDL</b><span>Add markers with one Resolve script, or import an EDL marker file by hand.</span></li>
+        <li class="card"><b>Audio tools</b><span>Export the whole song or a part as audio, and download from a YouTube, Instagram or Pinterest link you may use.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="resolve">
+    <div class="wrap split flip">
+      <div class="text">
+        <h2>Works with DaVinci Resolve Free.</h2>
+        <ol class="list">
+          <li><span>In beatLOM, pick your timeline's frame rate and click <b>Add to Resolve</b>.</span></li>
+          <li><span>In Resolve, put the playhead over the song and run <span class="menu">Workspace → Scripts → Add beat markers</span>.</span></li>
+          <li><span>Changed something? Run it again: beatLOM replaces only its own markers.</span></li>
+        </ol>
+        <p class="note">Your own markers and clips are not touched. Tick <b>Add 'Add beat markers' to DaVinci Resolve</b> when you install. Rather not use a script? <b>Export EDL…</b> gives a marker file to import.</p>
+      </div>
+      <div class="media">
+        <div class="card wide"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/keep.mp4" aria-label="Run again: beatLOM's markers are replaced, the editor's green markers stay"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="needs">
+    <div class="wrap">
+      <div class="head">
+        <h2>What you need</h2>
+        <p>beatLOM runs on your computer's processor. Nothing is uploaded.</p>
+      </div>
+      <div class="cols">
+        <div class="card box">
+          <h3>Your PC</h3>
+          <ul class="ticks">
+            <li>Windows 10 or 11 (64-bit)</li>
+            <li>No graphics card needed</li>
+            <li>About 1 GB of free disk space (the installer is about 300 MB)</li>
+            <li>DaVinci Resolve Free, for the script (tested with Resolve 21). The EDL works in any recent version.</li>
+          </ul>
+        </div>
+        <div class="card box">
+          <h3>Install</h3>
+          <ol class="list">
+            <li><span>Download <b class="ltr">beatLOM-Setup-&lt;version&gt;.exe</b> and run it. No admin rights are needed.</span></li>
+            <li><span>If Windows says <b>“Windows protected your PC”</b>, click <b>More info → Run anyway</b>. The installer isn’t code-signed yet.</span></li>
+            <li><span>Tick the DaVinci Resolve option if you use Resolve, then start beatLOM. Everything it needs is in the installer.</span></li>
+          </ol>
+          <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl style="justify-self:start"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="privacy">
+    <div class="wrap split">
+      <div class="text">
+        <h2>Your music stays on your PC.</h2>
+        <p>beatLOM finds beats and hits on your computer. It sends no usage data and no music anywhere, and needs no account. It goes online only when you ask it to: to download a link you paste, to get the YouTube helper on your first YouTube download, and to update the downloader.</p>
+      </div>
+      <svg class="lock" viewBox="0 0 360 260" aria-hidden="true">
+        <rect x="20" y="20" width="320" height="190" rx="18" fill="#343949"/>
+        <rect x="36" y="36" width="288" height="158" rx="10" fill="#1f222c"/>
+        <path d="M150 230h60l8 18h-76z" fill="#343949"/>
+        <use href="#mark" x="125" y="76" width="110" height="76" style="color:#f0f1f7"/>
+        <circle cx="300" cy="62" r="6" fill="#e64b3d"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="head"><h2>Questions</h2></div>
+      <div class="faq">
+        <details><summary>Is beatLOM free?</summary><p>Yes, for personal and client work. It is a public beta (0.9.x). beatLOM is free but not open source: see the <a href="https://github.com/laithmh/beatlom-app/blob/main/EULA.txt">EULA</a>.</p></details>
+        <details><summary>Do I need DaVinci Resolve Studio?</summary><p>No. Everything works in the free edition: the script uses only what Resolve Free allows, and the EDL import is built into Resolve.</p></details>
+        <details><summary>Will it change my timeline?</summary><p>It only adds markers. Running it again replaces only the markers beatLOM added; your own markers, clips and tracks are not touched.</p></details>
+        <details><summary>The beats are twice too fast or too slow.</summary><p>Press ×2 or ÷2, tap along with Tap, or type the BPM. For harder songs, turn on Accurate beats.</p></details>
+        <details><summary>Windows says “Windows protected your PC”.</summary><p>The installer isn’t code-signed yet. Click More info → Run anyway. Only download beatLOM from its official GitHub page.</p></details>
+        <details><summary>Does it work on a Mac?</summary><p>Not yet. beatLOM needs Windows 10 or 11 (64-bit).</p></details>
+        <details><summary>Can I download songs with it?</summary><p>From one public YouTube, Instagram or Pinterest link at a time, and only what you own or have permission to use. beatLOM gives you no rights to any music or video: you are responsible for what you download.</p></details>
+        <details><summary>Something went wrong. What now?</summary><p><a href="https://github.com/laithmh/beatlom-app/issues/new/choose">Open a bug report</a> with what you did and the exact message. The <a href="https://github.com/laithmh/beatlom-app/blob/main/USER_GUIDE.md">user guide</a> covers the common problems.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap end">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <h2>Try beatLOM, free.</h2>
+      <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+      <p class="meta">Free public beta · Windows · Works with DaVinci Resolve Free</p>
+    </div>
+  </section>
+</main>
+
+<dialog class="dl" id="dl" aria-labelledby="dl-title">
+  <form method="dialog" class="dl-in">
+    <h2 id="dl-title">Your download has started</h2>
+    <p class="muted" id="dl-file" data-label="{name} · {size} MB"></p>
+    <ol class="list">
+      <li><span>Open <b class="ltr" id="dl-name">beatLOM-Setup.exe</b> from your downloads.</span></li>
+      <li><span>If Windows says <b>“Windows protected your PC”</b>, click <b>More info → Run anyway</b>. The installer isn’t code-signed yet.</span></li>
+      <li><span>Tick the DaVinci Resolve option if you use Resolve, then start beatLOM.</span></li>
+    </ol>
+    <p class="note">Didn’t start? <a id="dl-alt" href="https://github.com/laithmh/beatlom-app/releases/latest">Download it from the releases page</a>.</p>
+    <button class="btn btn-ink" value="close" autofocus>Got it</button>
+  </form>
+</dialog>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>beatLOM by Laith MH · <span class="ltr">laithmhwork@gmail.com</span></span>
+    <nav aria-label="Links">
+      <a href="https://github.com/laithmh/beatlom-app/blob/main/USER_GUIDE.md">User guide</a>
+      <a href="https://github.com/laithmh/beatlom-app/issues/new/choose">Report a bug</a>
+      <a href="https://github.com/laithmh/beatlom-app/blob/main/EULA.txt">EULA</a>
+      <a href="https://github.com/laithmh/beatlom-app">GitHub</a>
+      <a href="https://laithmh.github.io/rotolom-app/">rotoLOM</a>
+      <a href="mailto:laithmhwork@gmail.com">Email</a>
+    </nav>
+    <span>Uses Beat This! (MIT), Basic Pitch (Apache 2.0), Demucs and FFmpeg (LGPL 3.0).</span>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

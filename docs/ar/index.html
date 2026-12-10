@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>beatLOM: علامات الإيقاع لـ DaVinci Resolve</title>
+<meta name="description" content="افتح أغنية وسيجد beatLOM إيقاعاتها ومازوراتها وضربات الطبول، ثم يضعها علامات على خطّك الزمني في DaVinci Resolve المجاني، على الإطار الصحيح تمامًا. نسخة تجريبية عامة مجانية لنظام Windows.">
+<link rel="canonical" href="https://laithmh.github.io/beatlom-app/ar/">
+<link rel="alternate" hreflang="en" href="https://laithmh.github.io/beatlom-app/">
+<link rel="alternate" hreflang="ar" href="https://laithmh.github.io/beatlom-app/ar/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="beatLOM: أغنية تدخل، علامات على الإيقاع">
+<meta property="og:description" content="علامات الإيقاع لبرنامج DaVinci Resolve المجاني، على الإطار الصحيح تمامًا. نسخة تجريبية عامة مجانية لنظام Windows.">
+<meta property="og:image" content="https://laithmh.github.io/beatlom-app/media/og.jpg">
+<meta property="og:url" content="https://laithmh.github.io/beatlom-app/ar/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/cairo-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 105 73"><g fill="currentColor" transform="translate(-507.346857 -19.453119)"><path transform="matrix(1.185619 0 0 1.185619 -50.002864 165.738829)" d="M533.374,-100.533C533.374,-97.101 531.565,-93.891 527.946,-90.903C525.775,-89.105 522.471,-87.12 518.035,-84.949C519.833,-81.844 520.732,-79.031 520.732,-76.509C520.732,-71.303 517.37,-67.451 510.646,-64.952C505.836,-63.178 500.233,-62.291 493.836,-62.291L475.625,-62.291L488.268,-98.222L500.875,-98.222L490.124,-67.894L491.91,-67.894C495.996,-67.894 499.451,-68.361 502.276,-69.295C506.455,-70.719 508.545,-73.042 508.545,-76.264C508.545,-77.291 508.078,-78.523 507.144,-79.959C506.21,-81.395 505.743,-82.439 505.743,-83.093C505.743,-83.42 505.766,-83.653 505.813,-83.793C506.28,-84.821 507.552,-85.825 509.63,-86.805C512.502,-88.183 514.603,-89.455 515.934,-90.623C518.175,-92.56 519.296,-94.802 519.296,-97.346C519.296,-100.942 516.553,-102.74 511.066,-102.74L470.092,-102.74L475.485,-111.565L516.354,-111.565C521.724,-111.565 525.751,-110.841 528.436,-109.394C531.728,-107.619 533.374,-104.666 533.374,-100.533Z"/><path transform="matrix(0.798445 0 0 0.798445 496.704191 -8.348544)" d="M90.423,34.82C106.752,37.61 125.308,40.827 136.98,66.293C143.261,79.994 139.311,105.577 130.5,105.661C123.291,105.729 114.461,106.592 115.359,103.465C119.343,89.601 128.731,62.116 97.637,41.272C95.419,39.784 92.739,38.412 84.717,36.097C87.551,35.172 87.461,35.205 90.423,34.82Z"/><path transform="matrix(0.798445 0 0 0.798445 496.704191 -8.348544)" d="M115.141,68.866C121.264,93.898 105.383,110.722 112.482,110.738C143.065,110.807 145.076,109.999 144.479,112.492C143.828,115.213 138.078,122.632 137.439,123.455C134.762,126.909 101.479,123.565 85.524,125.391C78.367,126.211 86.04,123.303 86.209,123.239C93.054,120.645 103.363,106.791 99.566,95.477C98.18,91.345 97.175,90.511 100.822,87.996C118.672,75.691 111.544,65.218 114.5,67.579C114.875,67.878 114.766,68.567 115.141,68.866Z"/></g></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><svg aria-hidden="true"><use href="#mark"/></svg><span class="ltr">beatLOM</span></a>
+    <nav class="nav" aria-label="الأقسام">
+      <a href="#how">كيف يعمل</a><a href="#features">المزايا</a><a href="#resolve">Resolve</a><a href="#faq">أسئلة</a>
+    </nav>
+    <a class="lang" href="../" hreflang="en" lang="en">English</a>
+    <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg><span>تنزيل</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-head">
+        <div>
+          <h1>أغنية تدخل.<br>علامات على الإيقاع.</h1>
+        </div>
+        <div class="hero-cta">
+          <p>علامات الإيقاع لبرنامج DaVinci Resolve المجاني. افتح أغنية، وسيجد beatLOM إيقاعاتها ومازوراتها وضربات الطبول، ثم يضعها على خطّك الزمني على الإطار الصحيح تمامًا. كفى ضغطًا على M بالأذن.</p>
+          <div class="row">
+            <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg>نزّل لنظام Windows</a>
+            <a class="btn btn-soft" href="#how">كيف يعمل</a>
+          </div>
+          <p class="meta">نسخة تجريبية عامة مجانية · لنظام Windows · لا يحتاج بطاقة رسوميات <span id="ver" data-label="· الإصدار {v}" hidden></span></p>
+        </div>
+      </div>
+      <div class="card film">
+        <video id="film" data-auto autoplay muted loop playsinline preload="metadata" poster="../media/film-poster.jpg" aria-label="beatLOM في 23 ثانية: تدخل أغنية، وتخرج علامات الإيقاع والطبول، وتوضع على خط زمني في DaVinci Resolve">
+          <source src="../media/film.mp4" type="video/mp4">
+        </video>
+        <button class="sound" id="sound" type="button" data-on="تشغيل الصوت" data-off="كتم الصوت" aria-pressed="false"><svg aria-hidden="true"><use href="#spk"/></svg><span>تشغيل الصوت</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="head">
+        <h2>كيف يعمل</h2>
+        <p>ثلاث خطوات، هي نفسها التي يقودك عبرها التطبيق: الأغنية، العلامات، Resolve.</p>
+      </div>
+      <div class="steps">
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/song.mp4" aria-label="موجة الأغنية تمتلئ بالعلامات: أحمر على بداية كل مازورة، وأزرق على باقي الإيقاعات"></video></div>
+          <h3><span class="dot" aria-hidden="true"></span>افتح أغنية</h3>
+          <p>MP3 أو WAV أو FLAC أو M4A أو ملف فيديو. يجد beatLOM الإيقاعات وبداية كل مازورة في ثوانٍ. بداية المازورة بالأحمر، وباقي الإيقاعات بالأزرق.</p>
+        </article>
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/hits.mp4" aria-label="ضربات الطبل الكبير والسنير تظهر علامات خاصة تحت الموجة"></video></div>
+          <h3>صحّح وأضف الضربات</h3>
+          <p>السرعة خاطئة؟ اضغط ×2 أو ÷2، أو انقر مع الإيقاع، أو اكتب BPM. أضف علامات على الطبل الكبير والسنير والهاي هات والباص وغيرها، وأضف العلامات أو احذفها يدويًا.</p>
+        </article>
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/resolve.mp4" aria-label="العلامات توضع على خط زمني في DaVinci Resolve فوق الأغنية"></video></div>
+          <h3>أرسلها إلى Resolve</h3>
+          <p>انقر Add to Resolve، ثم شغّل سكربتًا واحدًا في Resolve. توضع العلامات على خطّك الزمني، مصطفّة مع الأغنية.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="frames">
+    <div class="wrap split">
+      <div class="text">
+        <h2>على الإطار الصحيح تمامًا.</h2>
+        <p>العلامات التي تُضغط بالأذن تتقدّم أو تتأخر إطارًا. يحسب beatLOM إطار كل علامة من زمن الإيقاع ومعدّل إطارات خطّك الزمني: 23.976 أو 24 أو 25 أو 29.97 (مع drop-frame أيضًا) أو 30 أو 50 أو 59.94 أو 60.</p>
+        <p>مع السكربت، يخبر Resolve نفسه beatLOM بمعدّل الإطارات وبموضع الأغنية، فلا مجال لضبطهما خطأً.</p>
+      </div>
+      <div class="media">
+        <div class="card wide"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/frame.mp4" aria-label="علامة على الإطار 240 بمعدّل 24 تبقى على اللحظة نفسها في كل معدّل إطارات"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="features">
+    <div class="wrap">
+      <div class="head">
+        <h2>ما تحصل عليه</h2>
+        <p>الاكتشاف التلقائي مسودة أولى: كل علامة قابلة للتصحيح يدويًا.</p>
+      </div>
+      <ul class="feats">
+        <li class="card"><b>Grid أو Free</b><span>شبكة واحدة ثابتة لمعظم الموسيقى، أو كل إيقاع مكتشف للعزف الحي أو السرعة المتغيرة.</span></li>
+        <li class="card"><b>إيقاعات أدق</b><span>يجد نموذج Beat This! الإيقاعات وبدايات المازورات بموثوقية أعلى، وأبطأ بنحو 15 ثانية.</span></li>
+        <li class="card"><b>ضربات الطبول والآلات</b><span>الطبل الكبير والسنير والهاي هات والباص والأكوردات واللحن، لكلٍّ لونه ومنزلق كميته.</span></li>
+        <li class="card"><b>فصل الآلات</b><span>يقسم الأغنية إلى طبول وباص وغيتار وبيانو وغناء وغيرها، ويضع علامات كل جزء منه وحده.</span></li>
+        <li class="card"><b>سكربت أو EDL</b><span>أضف العلامات بسكربت واحد في Resolve، أو استورد ملف علامات EDL يدويًا.</span></li>
+        <li class="card"><b>أدوات الصوت</b><span>صدّر الأغنية كاملة أو جزءًا منها كصوت، ونزّل من رابط YouTube أو Instagram أو Pinterest يحق لك استخدامه.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="resolve">
+    <div class="wrap split flip">
+      <div class="text">
+        <h2>يعمل مع DaVinci Resolve المجاني.</h2>
+        <ol class="list">
+          <li><span>في beatLOM، اختر معدّل إطارات خطّك الزمني وانقر <b class="ltr">Add to Resolve</b>.</span></li>
+          <li><span>في Resolve، ضع رأس التشغيل فوق الأغنية وشغّل <span class="menu ltr">Workspace → Scripts → Add beat markers</span>.</span></li>
+          <li><span>غيّرت شيئًا؟ شغّله مجددًا: يستبدل beatLOM علاماته هو فقط.</span></li>
+        </ol>
+        <p class="note">لا تُمسّ علاماتك ومقاطعك. فعّل خيار <b class="ltr">Add 'Add beat markers' to DaVinci Resolve</b> أثناء التثبيت. لا تريد سكربتًا؟ يعطيك <b class="ltr">Export EDL…</b> ملف علامات تستورده.</p>
+      </div>
+      <div class="media">
+        <div class="card wide"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/keep.mp4" aria-label="التشغيل مجددًا: تُستبدل علامات beatLOM وتبقى العلامات الخضراء التي وضعها المونتير"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="needs">
+    <div class="wrap">
+      <div class="head">
+        <h2>ما تحتاجه</h2>
+        <p>يعمل beatLOM على معالج جهازك. لا يُرفع أي شيء.</p>
+      </div>
+      <div class="cols">
+        <div class="card box">
+          <h3>جهازك</h3>
+          <ul class="ticks">
+            <li>Windows 10 أو 11 (64 بت)</li>
+            <li>لا حاجة لبطاقة رسوميات</li>
+            <li>نحو 1 غيغابايت من المساحة الحرة (المثبّت نحو 300 ميغابايت)</li>
+            <li>DaVinci Resolve المجاني للسكربت (جُرّب مع Resolve 21). يعمل ملف EDL مع أي إصدار حديث.</li>
+          </ul>
+        </div>
+        <div class="card box">
+          <h3>التثبيت</h3>
+          <ol class="list">
+            <li><span>نزّل <b class="ltr">beatLOM-Setup-&lt;version&gt;.exe</b> وشغّله. لا يحتاج صلاحيات المدير.</span></li>
+            <li><span>إذا ظهرت رسالة <b class="ltr">“Windows protected your PC”</b>، انقر <b class="ltr">More info → Run anyway</b>. المثبّت غير موقّع رقميًا بعد.</span></li>
+            <li><span>فعّل خيار DaVinci Resolve إن كنت تستخدمه، ثم شغّل beatLOM. كل ما يحتاجه موجود في المثبّت.</span></li>
+          </ol>
+          <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl style="justify-self:start"><svg aria-hidden="true"><use href="#down"/></svg>نزّل لنظام Windows</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="privacy">
+    <div class="wrap split">
+      <div class="text">
+        <h2>موسيقاك تبقى على جهازك.</h2>
+        <p>يجد beatLOM الإيقاعات والضربات على جهازك. لا يرسل أي بيانات استخدام ولا أي موسيقى إلى أي مكان، ولا يحتاج حسابًا. لا يتصل بالإنترنت إلا حين تطلب: لتنزيل رابط تلصقه، ولجلب أداة YouTube المساعدة في أول تنزيل من YouTube، ولتحديث أداة التنزيل.</p>
+      </div>
+      <svg class="lock" viewBox="0 0 360 260" aria-hidden="true">
+        <rect x="20" y="20" width="320" height="190" rx="18" fill="#343949"/>
+        <rect x="36" y="36" width="288" height="158" rx="10" fill="#1f222c"/>
+        <path d="M150 230h60l8 18h-76z" fill="#343949"/>
+        <use href="#mark" x="125" y="76" width="110" height="76" style="color:#f0f1f7"/>
+        <circle cx="300" cy="62" r="6" fill="#e64b3d"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="head"><h2>أسئلة</h2></div>
+      <div class="faq">
+        <details><summary>هل beatLOM مجاني؟</summary><p>نعم، للاستخدام الشخصي ولأعمال العملاء. وهو نسخة تجريبية عامة (0.9.x). beatLOM مجاني لكنه ليس مفتوح المصدر: راجع <a href="https://github.com/laithmh/beatlom-app/blob/main/EULA.txt">اتفاقية الترخيص</a>.</p></details>
+        <details><summary>هل أحتاج DaVinci Resolve Studio؟</summary><p>لا. كل شيء يعمل في النسخة المجانية: السكربت لا يستخدم إلا ما يسمح به Resolve المجاني، واستيراد EDL مدمج في Resolve.</p></details>
+        <details><summary>هل سيغيّر خطّي الزمني؟</summary><p>يضيف علامات فقط. تشغيله مجددًا يستبدل العلامات التي أضافها beatLOM فقط؛ ولا تُمسّ علاماتك ومقاطعك ومساراتك.</p></details>
+        <details><summary>الإيقاعات أسرع أو أبطأ بمرتين.</summary><p>اضغط ×2 أو ÷2، أو انقر مع الإيقاع بزر Tap، أو اكتب BPM. وللأغاني الأصعب، فعّل خيار الإيقاعات الأدق.</p></details>
+        <details><summary>يقول Windows ‏“Windows protected your PC”.</summary><p>المثبّت غير موقّع رقميًا بعد. انقر More info ← Run anyway. نزّل beatLOM من صفحته الرسمية على GitHub فقط.</p></details>
+        <details><summary>هل يعمل على Mac؟</summary><p>ليس بعد. يحتاج beatLOM إلى Windows 10 أو 11 (64 بت).</p></details>
+        <details><summary>هل أستطيع تنزيل الأغاني به؟</summary><p>من رابط عام واحد في كل مرة من YouTube أو Instagram أو Pinterest، وفقط ما تملكه أو لديك إذن باستخدامه. لا يمنحك beatLOM أي حقوق في أي موسيقى أو فيديو: أنت المسؤول عمّا تنزّله.</p></details>
+        <details><summary>حدث خطأ. ماذا أفعل؟</summary><p><a href="https://github.com/laithmh/beatlom-app/issues/new/choose">افتح بلاغ خطأ</a> واذكر ما فعلته ونص الرسالة كما هو. يغطّي <a href="https://github.com/laithmh/beatlom-app/blob/main/USER_GUIDE.md">دليل المستخدم</a> (بالإنجليزية) المشاكل الشائعة.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap end">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <h2>جرّب beatLOM مجانًا.</h2>
+      <a class="btn btn-ink" href="https://github.com/laithmh/beatlom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg>نزّل لنظام Windows</a>
+      <p class="meta">نسخة تجريبية عامة مجانية · لنظام Windows · يعمل مع DaVinci Resolve المجاني</p>
+    </div>
+  </section>
+</main>
+
+<dialog class="dl" id="dl" aria-labelledby="dl-title">
+  <form method="dialog" class="dl-in">
+    <h2 id="dl-title">بدأ التنزيل</h2>
+    <p class="muted" id="dl-file" data-label="{name} · {size} MB"></p>
+    <ol class="list">
+      <li><span>افتح <b class="ltr" id="dl-name">beatLOM-Setup.exe</b> من مجلد التنزيلات.</span></li>
+      <li><span>إذا ظهرت رسالة <b class="ltr">“Windows protected your PC”</b>، انقر <b class="ltr">More info → Run anyway</b>. المثبّت غير موقّع رقميًا بعد.</span></li>
+      <li><span>فعّل خيار DaVinci Resolve إن كنت تستخدمه، ثم شغّل beatLOM.</span></li>
+    </ol>
+    <p class="note">لم يبدأ التنزيل؟ <a id="dl-alt" href="https://github.com/laithmh/beatlom-app/releases/latest">نزّله من صفحة الإصدارات</a>.</p>
+    <button class="btn btn-ink" value="close" autofocus>حسنًا</button>
+  </form>
+</dialog>
+
+<footer class="foot">
+  <div class="wrap">
+    <span><span class="ltr">beatLOM</span> من صنع Laith MH · <span class="ltr">laithmhwork@gmail.com</span></span>
+    <nav aria-label="روابط">
+      <a href="https://github.com/laithmh/beatlom-app/blob/main/USER_GUIDE.md">دليل المستخدم</a>
+      <a href="https://github.com/laithmh/beatlom-app/issues/new/choose">الإبلاغ عن خطأ</a>
+      <a href="https://github.com/laithmh/beatlom-app/blob/main/EULA.txt">اتفاقية الترخيص</a>
+      <a href="https://github.com/laithmh/beatlom-app">GitHub</a>
+      <a href="https://laithmh.github.io/rotolom-app/ar/">rotoLOM</a>
+      <a href="mailto:laithmhwork@gmail.com">البريد</a>
+    </nav>
+    <span>يستخدم Beat This! ‏(MIT) وBasic Pitch ‏(Apache 2.0) وDemucs وFFmpeg ‏(LGPL 3.0).</span>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

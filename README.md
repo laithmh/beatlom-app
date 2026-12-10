@@ -18,6 +18,10 @@ Beat markers for <b>DaVinci Resolve (Free)</b>, on the right frames.</p>
   <a href="README.ar.md">العربية</a>
 </p>
 
+<p align="center">
+  <img src="assets/beatlom-demo.gif" alt="A song goes into beatLOM, beat markers fill its waveform, and they stay on the exact frame at any frame rate" width="720">
+</p>
+
 Open a song, and beatLOM finds its beats, the start of each bar and the instrument hits: kick, snare,
 hi-hats, bass and more. Fix anything by hand, then put the markers on your Resolve timeline in one click.
 Cut your edit to the music instead of hunting for beats by ear. beatLOM is free to use, for personal and
