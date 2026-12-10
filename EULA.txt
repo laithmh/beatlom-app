@@ -1,0 +1,44 @@
+beatLOM End User Licence Agreement
+
+beatLOM is made by Laith MH (the "author"). Contact: laithmhwork@gmail.com
+By installing or using beatLOM you agree to these terms.
+
+1. Use. You may install and use beatLOM free of charge, for personal and commercial work. The markers,
+   projects and files you make with beatLOM are yours. beatLOM gives you no rights to any music: music
+   in your videos needs its own licence.
+
+2. Restrictions. beatLOM is not open source. You may not sell, rent or redistribute beatLOM or parts of
+   it, and you may not modify, decompile or reverse engineer it, except where the law or section 3 allows
+   it. Share the official download link instead of the files.
+
+3. Third-party components. beatLOM includes third-party software and models, such as Python, librosa,
+   NumPy, SciPy, ONNX Runtime, FFmpeg (LGPL 3.0), libsndfile and libsoxr (LGPL 2.1), yt-dlp (Unlicense),
+   the Basic Pitch model by Spotify (Apache 2.0), the Beat This! model by CPJKU (MIT) and the Demucs
+   htdemucs_6s model by Meta. The Demucs weights have no stated licence and are treated as CC BY-NC 4.0
+   (non-commercial): they are used only by Separate instruments, and beatLOM is distributed free of charge.
+   On the first YouTube download beatLOM also fetches Deno (MIT) from its official release. These parts are
+   licensed under their own terms, listed in THIRD_PARTY_NOTICES.txt; nothing in this agreement limits
+   your rights under those licences. In particular, you may replace FFmpeg (engine\third_party\ffmpeg)
+   and the libsndfile and libsoxr libraries with your own builds, and reverse engineer beatLOM as far as
+   needed to debug such changes. The FFmpeg source is attached to each beatLOM release and available on
+   request (see engine\third_party\ffmpeg\SOURCE.txt).
+
+4. Privacy. beatLOM finds beats and hits on your computer. It sends no usage data and no music anywhere;
+   your songs and projects stay on your computer. It connects to the internet only when you ask it to:
+   to download a link you paste (from that site), to get the YouTube helper Deno on the first YouTube
+   download, and to check for or install a yt-dlp update (from GitHub).
+
+5. Downloads. Download only what you own or have permission to use. beatLOM gives you no rights to any
+   music or video, and downloading can break a site's terms: you are responsible for what you download.
+
+6. No warranty. beatLOM is provided "as is", without warranty of any kind. Check the markers before you
+   deliver work made with them.
+
+7. Liability. To the extent permitted by law, the author is not liable for any damage or loss arising
+   from the use of beatLOM, including lost work or lost profits.
+
+8. Termination. This licence ends automatically if you break these terms. You must then uninstall
+   beatLOM and delete your copies.
+
+9. Changes. Future versions may come with different terms, including paid editions. These terms apply
+   to the version you installed.

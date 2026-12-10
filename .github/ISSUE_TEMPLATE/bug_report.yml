@@ -1,0 +1,61 @@
+name: Bug report
+description: Something went wrong in beatLOM.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The quickest fix comes from clear steps: what you opened (file type and
+        length), what you clicked, and the exact message beatLOM showed.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. Copy the exact message if there was one.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: beatLOM version
+      description: In the app, ⋮ (top right) → About and licences shows it.
+      placeholder: "0.9.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Opening a song or project
+        - Beats, bars or tempo
+        - Hits or Separate instruments
+        - DaVinci Resolve (Add beat markers script)
+        - EDL import in Resolve
+        - Downloading a link
+        - Export audio
+        - Install or uninstall
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: resolve
+    attributes:
+      label: Resolve version and timeline frame rate
+      placeholder: "DaVinci Resolve 21 Free, 29.97 drop-frame"
+
+  - type: input
+    id: link
+    attributes:
+      label: The link (download problems only)
+      description: The public link you tried. Leave this empty for anything else.
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: A screenshot of the message or of the wrong markers. Attach it by dragging it here.
