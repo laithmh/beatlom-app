@@ -141,7 +141,9 @@ The ⋮ menu → **Keyboard shortcuts** lists them all.
 
 ## Uninstall
 
-*Windows Settings → Apps → beatLOM → Uninstall*. Your songs, projects and exports stay where they are.
+*Windows Settings → Apps → beatLOM → Uninstall*. This also removes the Resolve script and beatLOM's own
+downloaded tools and temporary files (in `%LOCALAPPDATA%\beatLOM`). Your songs, projects and exports stay
+where they are.
 
 ## Licences
 
