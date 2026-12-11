@@ -12,16 +12,16 @@ By installing or using beatLOM you agree to these terms.
    it. Share the official download link instead of the files.
 
 3. Third-party components. beatLOM includes third-party software and models, such as Python, librosa,
-   NumPy, SciPy, ONNX Runtime, FFmpeg (LGPL 3.0), libsndfile and libsoxr (LGPL 2.1), yt-dlp (Unlicense),
-   the Basic Pitch model by Spotify (Apache 2.0), the Beat This! model by CPJKU (MIT) and the Demucs
-   htdemucs_6s model by Meta. The Demucs weights have no stated licence and are treated as CC BY-NC 4.0
-   (non-commercial): they are used only by Separate instruments, and beatLOM is distributed free of charge.
-   On the first YouTube download beatLOM also fetches Deno (MIT) from its official release. These parts are
-   licensed under their own terms, listed in THIRD_PARTY_NOTICES.txt; nothing in this agreement limits
-   your rights under those licences. In particular, you may replace FFmpeg (engine\third_party\ffmpeg)
-   and the libsndfile and libsoxr libraries with your own builds, and reverse engineer beatLOM as far as
-   needed to debug such changes. The FFmpeg source is attached to each beatLOM release and available on
-   request (see engine\third_party\ffmpeg\SOURCE.txt).
+   NumPy, SciPy, ONNX Runtime, the Microsoft Visual C++ runtime, FFmpeg (LGPL 3.0), libsndfile and libsoxr
+   (LGPL 2.1), yt-dlp (Unlicense), the Basic Pitch model by Spotify (Apache 2.0), the Beat This! model by
+   CPJKU (MIT) and the Demucs htdemucs_6s model by Meta. The Demucs weights have no stated licence and are
+   treated as CC BY-NC 4.0 (non-commercial): they are used only by Separate instruments, and beatLOM is
+   distributed free of charge. On the first YouTube download beatLOM also fetches Deno (MIT) from its
+   official release. These parts are licensed under their own terms, listed in THIRD_PARTY_NOTICES.txt;
+   nothing in this agreement limits your rights under those licences. In particular, you may replace FFmpeg
+   (engine\third_party\ffmpeg) and the libsndfile and libsoxr libraries with your own builds, and reverse
+   engineer beatLOM as far as needed to debug such changes. The FFmpeg source is attached to each beatLOM
+   release and available on request (see engine\third_party\ffmpeg\SOURCE.txt).
 
 4. Privacy. beatLOM finds beats and hits on your computer. It sends no usage data and no music anywhere;
    your songs and projects stay on your computer. It connects to the internet only when you ask it to:
